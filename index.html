@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUPER TOSS</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden}
+body{
+ min-height:100vh;min-height:100svh;
+ background:
+ radial-gradient(at 0% 10%,#21120e,transparent 40%),
+ radial-gradient(at 100% 90%,#00302d,transparent 40%),
+ #030812;
+ font-family:Arial,sans-serif;color:#edf5ff;
+ display:flex;align-items:center;justify-content:center;
+ padding:12px;
+}
+.card{
+ width:100%;max-width:650px;
+ max-height:calc(100svh - 24px);
+ overflow:hidden;
+ border:1px solid #263b49;border-radius:30px;
+ background:linear-gradient(145deg,#07111d,#050c17);
+ padding:clamp(14px,4svh,28px) 20px;
+ text-align:center;
+}
+.logo{
+ width:clamp(75px,18svh,124px);
+ height:clamp(75px,18svh,124px);
+ margin:0 auto clamp(10px,2.5svh,22px);
+ padding:5px;border-radius:50%;
+ background:linear-gradient(135deg,#e7e4c9,#00dfff,#0089ba);
+ box-shadow:0 0 16px #00dfff55;
+}
+.logo img{
+ width:100%;height:100%;object-fit:cover;
+ border-radius:50%;border:2px solid #07111d;display:block;
+}
+.verified{
+ display:inline-flex;align-items:center;gap:8px;
+ border:1px solid #007d94;border-radius:30px;
+ padding:7px 13px;color:#00d8f5;
+ font-size:clamp(11px,3.5vw,15px);
+ margin-bottom:clamp(12px,3svh,25px);
+}
+.check{
+ width:20px;height:20px;border:2px solid #00d8f5;
+ border-radius:50%;display:flex;
+ align-items:center;justify-content:center;
+}
+h1{font-size:clamp(20px,6vw,27px);margin-bottom:8px;line-height:1.2}
+.fire{font-size:30px;margin-bottom:clamp(8px,2svh,18px)}
+.description{
+ color:#aab4c4;font-size:clamp(13px,4vw,16px);
+ line-height:1.5;margin-bottom:clamp(12px,3svh,25px);
+}
+.join{
+ width:100%;min-height:clamp(48px,9svh,60px);
+ display:flex;justify-content:center;align-items:center;gap:12px;
+ border-radius:23px;
+ background:linear-gradient(100deg,#04a9ed,#08c3e9);
+ color:white;text-decoration:none;
+ font-size:clamp(15px,4.5vw,19px);
+}
+.join svg{width:25px;height:25px;fill:white}
+.access{color:#8491a2;font-size:12px;margin-top:clamp(8px,2svh,19px)}
+hr{border:0;border-top:1px solid #293744;margin:clamp(12px,3svh,29px) 0 clamp(10px,2svh,20px)}
+.footer{color:#8290a0;font-size:11px;line-height:1.4}
+@media(max-height:650px){
+ .card{padding:10px 16px}
+ .logo{width:65px;height:65px;margin-bottom:8px}
+ .verified{margin-bottom:9px;padding:5px 10px}
+ .fire{font-size:22px;margin-bottom:5px}
+ .description{font-size:12px;margin-bottom:9px}
+ .join{min-height:42px}
+ .access{margin-top:7px}
+ hr{margin:10px 0 8px}
+ .footer{font-size:10px}
+}
+</style>
+</head>
+<body>
+<div class="card">
+ <div class="logo">
+  <img src="logo.jpg" alt="SUPER TOSS">
+ </div>
+ <div class="verified">
+  <span class="check">✓</span>
+  Cricket Updates Channel
+ </div>
+ <h1>SUPER TOSS</h1>
+ <div class="fire">🔥</div>
+ <p class="description">
+ Exclusive cricket insights, match analysis, and live updates shared inside our Telegram channel.
+ </p>
+ <a class="join"
+ href="https://t.me/+zproRYObp24xY2E1"
+ target="_blank" rel="noopener noreferrer">
+ <svg viewBox="0 0 24 24">
+ <path d="M21.8 3.2 18.5 20c-.25 1.18-.9 1.47-1.83.92l-5.06-3.73-2.44 2.35c-.27.27-.5.5-1.02.5l.36-5.15 9.38-8.47c.41-.36-.09-.56-.64-.2L5.66 13.53.65 11.97c-1.1-.35-1.12-1.1.23-1.63L20.48 2.7c.9-.33 1.68.22 1.32.5z"/>
+ </svg>
+ Join on Telegram
+ </a>
+ <p class="access">Click above to access the channel</p>
+ <hr>
+ <div class="footer">
+ © 2026 SUPER TOSS · Independent cricket channel
+ </div>
+</div>
+</body>
+</html>
